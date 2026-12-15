@@ -30,7 +30,7 @@ How to Install
 
   - run flask run
 
-  - - go to the link that is shown in the terminal box
+  - go to the link that is shown in the terminal box
 
 
 
