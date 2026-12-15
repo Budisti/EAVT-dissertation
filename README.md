@@ -12,7 +12,7 @@ How to Install
 
   - go to https://www.python.org/downloads/
 
-  - click on standalone installer for python 
+  - click on standalone installer for python or click here https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe
 
 2.  
 
