@@ -8,7 +8,13 @@ https://github.com/user-attachments/assets/8bef3ae1-8753-469a-a027-7a1e92e0bd78
 
 How to Install
 
-1. 2. 3.
+1. Install python
+
+  - go to https://www.python.org/downloads/
+
+  - click on standalone installer for python 
+
+2.  
 
 
 
