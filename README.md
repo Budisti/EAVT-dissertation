@@ -12,9 +12,25 @@ How to Install
 
   - go to https://www.python.org/downloads/
 
-  - click on standalone installer for python or click here https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe
+  - click on standalone installer for python, the second option
 
-2.  
+2. install and run flask
+
+  - change the directory of the terminal where the folder project is located
+
+  - run python -m venv venv
+
+  - run .\venv\Scripts\activate
+
+  - run pip install flask
+
+  - run pip install numpy
+
+  - run pip install pandas
+
+  - run flask run
+
+  - - go to the link that is shown in the terminal box
 
 
 
