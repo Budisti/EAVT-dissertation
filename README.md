@@ -1,4 +1,4 @@
-The project is not completed and there are bugs that need to be fixed.
+The project is not complete and there are bugs that need to be fixed.
 
 The app was my dissertation project, and the goal of the project was to implement certain features that Google Analytics offers to its users.
 
@@ -14,13 +14,11 @@ How to Install
 
   - click on standalone installer for python, the second option
 
+  - after the download is complete, open the file and check both boxes and proceed by clicking install
+
 2. install and run flask
 
   - change the directory of the terminal where the folder project is located
-
-  - run python -m venv venv
-
-  - run .\venv\Scripts\activate
 
   - run pip install flask
 
