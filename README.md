@@ -28,7 +28,7 @@ How to Install
 
   - run flask run
 
-  - go to the link that is shown in the terminal box
+  - at your browser, go to the link that is shown in the terminal box
 
 
 
